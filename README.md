@@ -8,4 +8,5 @@ Each app gets its own folder with an `index.html`, so its policy lives at `https
 |---|---|
 | ADHD Reminder | https://hapshanko.github.io/privacy/adhd-reminder/ |
 
-A published URL is linked from inside the app and from its Play listing, so never rename or move a folder once it's live.
+## URLs never break
+Every URL in the table is given to Google Play and linked from the app. Never rename this repo, and never rename, move or delete a published folder. If a page has to move, leave a redirect page at the old path.
